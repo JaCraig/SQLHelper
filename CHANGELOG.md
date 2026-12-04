@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/SQLHelper/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([eebc21d](https://www.github.com/JaCraig/SQLHelper/commit/eebc21dc0dc7d67e67047307f0c2408b55bc201d))
+
+### Other
+
+* Merge pull request #435 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([eea5fbb](https://www.github.com/JaCraig/SQLHelper/commit/eea5fbb35a98ac1452f07728dc0d289eeae0383a))
+* Change Dependabot workflow trigger to pull_request ([5d863cf](https://www.github.com/JaCraig/SQLHelper/commit/5d863cfa3901da4584c0fa294b239d327f878b66))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/SQLHelper/releases/tag/v6.0.0) (2026-11-14)
 
